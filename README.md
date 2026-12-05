@@ -1,5 +1,11 @@
 # Vihanga Ground Control Station
 
+<!-- project-brief -->
+**UAV systems / ground software** · `Mission Planner-based prototype`
+
+Documented telemetry experiments; no physical cloud flight-command authority.
+<!-- /project-brief -->
+
 **Vihanga GCS** is a Windows ground-control station based on [ArduPilot Mission Planner](https://github.com/ArduPilot/MissionPlanner). It adds an authenticated private-cloud telemetry path from an actual flight controller to the native Mission Planner interface.
 
 The source repository remains named `AeroHelm-GCS` for compatibility with existing build scripts, namespaces and installations. **Vihanga GCS** is the operator-facing product name.
