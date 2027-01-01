@@ -67,6 +67,8 @@ namespace AeroHelm.GcsCloud
             });
             _operations.DropDownItems.Add("Cameras", null,
                 (sender, e) => ShowWorkspace(new AeroHelmVisionWindow()));
+            _operations.DropDownItems.Add("ACPS Live Vision", null,
+                (sender, e) => ShowWorkspace(new AeroHelmAcpsVideoWindow()));
             menu.Items.Insert(at++, _operations);
 
             _planSurvey = new ToolStripMenuItem("Survey and corridor planning");
